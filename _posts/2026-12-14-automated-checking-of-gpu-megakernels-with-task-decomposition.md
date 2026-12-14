@@ -229,7 +229,7 @@ The lowered kernels run as fast as the originals. 83% of the configurations are 
 
 ## Getting started
 
-MegaVerify is part of TIRx Harness (`tirx_harness.megaverify`). To try it, start with the [GitHub repository](https://github.com/mlc-ai/TIRx-harness), which covers installation. The [MegaVerify section](https://github.com/mlc-ai/TIRx-harness/blob/main/docs/components/tools.md#megaverify) of its documentation explains how to decompose and check your own kernel, and [`tools/examples/megaverify`](https://github.com/mlc-ai/TIRx-harness/tree/main/tools/examples/megaverify) holds the 97 example kernels of this post.
+MegaVerify is part of [TIRx Harness](https://github.com/mlc-ai/TIRx-harness) (`tirx_harness.megaverify`), whose repository covers installation. The [MegaVerify section](https://github.com/mlc-ai/TIRx-harness/blob/main/docs/components/tools.md#megaverify) of its documentation explains how to decompose and check your own kernel, and [`tools/examples/megaverify`](https://github.com/mlc-ai/TIRx-harness/tree/main/tools/examples/megaverify) holds the 97 example kernels of this post.
 
 ## Acknowledgments
 
